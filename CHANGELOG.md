@@ -10,6 +10,29 @@ version needs to know what moved.
 History before 1.0.0 (the Quiz 1 sheets, versions 1.0.0–2.7.0) is in the
 [iitj-bsmtsem1-quiz1-prep changelog](https://github.com/iambeniwal/iitj-bsmtsem1-quiz1-prep/blob/main/CHANGELOG.md).
 
+## [2.10.2] — 2026-11-30
+
+### Added
+- **Statistics for Managers: the faculty's end-term mock paper, solved** (LMS announcement 20300,
+  28 November). All 17 questions are restated in the notes under L#33 ("Mock paper from the faculty
+  (28 Nov)" in each unit they belong to), each solved step by step with every figure checked twice, plus
+  20 new questions in the same patterns, 8 traps, 4 flashcards and 2 diagrams (the 99% interval of Q17 and
+  the z-scores of Q7). The notes include a table of which formulas the paper prints (binomial, Poisson,
+  normal, standard error, margin of error, z for 90/95/99%) and which you have to memorise. The paper has
+  its own errors, flagged in the notes: Q16 jumps from part (a) to (d), and its day counts add to 165 while
+  the question says 150 (solved with 165).
+- **End-term format for Statistics** on the exams tab: Section A, 15 questions of 4 marks, attempt any 13;
+  Section B, 2 questions of 8 marks, attempt one; non-programmable scientific calculator.
+
+### Changed
+- Every course's end-term note now points to the hall-ticket download (LMS announcement 20163, 26 November)
+  in place of "the admit card comes by email".
+- Statistics and Marketing Quiz 2 (21 November) are marked done.
+
+### Notes
+- No new lectures on the LMS since 17 November (all six courses checked). Other announcements read: none
+  beyond 20163 and 20300. 3,789 questions (+20).
+
 ## [2.10.1] — 2026-11-23
 
 ### Fixed

@@ -43,7 +43,7 @@ const endTerm = (day, slot, start, end, extra) => ({ id: "end", name: "End-term 
   start, end, when: day + " · " + slot,
   note: "Offline, pen and paper: " + day + ", " + slot + " IST, a 2-hour paper at the exam centre you chose (12 centres across India). " +
     "Syllabus: everything taught till the end of November. No negative marking. The end-term is 60% of the course grade (LMS announcement 20109, 23 Nov). " +
-    "The admit card comes by email about two weeks before." + (extra ? " " + extra : "") });
+    "Download your hall ticket from the link in LMS announcement 20163 (26 Nov), using your roll number and registered mobile number." + (extra ? " " + extra : "") });
 
 HUB.semesters = [
   { n: 1, label: "Semester 1", term: "Jul–Dec 2026", courses: [
@@ -148,7 +148,7 @@ HUB.semesters = [
           scope: "all", scopeText: "Topics 1–7, to Introduction to Probability 2" },
         /* Quiz 2: LMS announcement 19812 (12 Nov). Its syllabus names three topics; hypothesis
            testing (L#27–32) is not among them and is end-term material. */
-        { id: "q2", name: "Quiz 2", status: "upcoming",
+        { id: "q2", name: "Quiz 2", status: "done",
           lectures: [10,  11,  12,  13,  14,  15,  16,  17,  18,  19,  20,  21,  22,  23,  24,  25,  26],
           start: "2026-11-21T16:45:00+05:30", end: "2026-11-21T17:05:00+05:30", join: "2026-11-21T16:30:00+05:30",
           durationMin: 20, questions: 40, marks: 40, types: "MCQ",
@@ -156,7 +156,10 @@ HUB.semesters = [
           scopeText: "Discrete and continuous probability distributions, sampling distributions, interval estimation" },
         endTerm("Sat 5 Dec", "2–4 PM", "2026-12-05T14:00:00+05:30", "2026-12-05T16:00:00+05:30", "Dr. Srivastav on the paper (L#33, 15 Nov): 60 marks; very short, short and longer questions with 2–3 parts; Anderson chapters 1–9, mostly 1–8, with hypothesis testing (chapter 9) " +
             "only as one or two conceptual points; the practice questions and recorded-session problems cover it. Bring a non-programmable scientific calculator; z values are printed in the paper. " +
-            "He also said quizzes are 40%, which the LMS confirmed on 23 Nov (announcement 20109: quizzes 40%, end-term 60%).")
+            "He also said quizzes are 40%, which the LMS confirmed on 23 Nov (announcement 20109: quizzes 40%, end-term 60%). " +
+            "Mock paper (LMS announcement 20300, 28 Nov; solved in the notes under L#33): Section A has 15 short numerical and application questions of 4 marks, attempt any 13; Section B has 2 questions of 8 marks, attempt one. " +
+            "The paper prints only the binomial, Poisson and normal formulas, the standard error and margin of error, and z for 90/95/99% (1.645, 1.960, 2.576); every other formula has to be memorised. " +
+            "The mock paper has no hypothesis-testing question.")
       ]
     },
     {
@@ -171,7 +174,7 @@ HUB.semesters = [
           scope: "all", scopeText: "All topics covered to 27 September 2026" },
         /* Quiz 2: LMS announcement 19814 (12 Nov). Question count and marks are not disclosed, so the
            mock paper borrows Quiz 1's format; the syllabus is every topic taught after Quiz 1. */
-        { id: "q2", name: "Quiz 2", status: "upcoming",
+        { id: "q2", name: "Quiz 2", status: "done",
           lectures: [20,  21,  23,  24,  25,  26,  27,  28,  29,  30,  31,  32,  33,  34,  35,  36,  37,  38,  40],
           start: "2026-11-21T17:30:00+05:30", end: "2026-11-21T18:00:00+05:30", join: "2026-11-21T17:15:00+05:30",
           durationMin: 30, questions: null, marks: null, types: "MCQ and MSQ (multiple-correct)",

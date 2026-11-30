@@ -149,6 +149,8 @@ python3 tools/build-offline.py
 
 Full history in [`CHANGELOG.md`](CHANGELOG.md). Most recent:
 
+- **[2.10.2] — 2026-11-30**: Statistics end-term mock paper (LMS announcement 20300) solved in full, with
+  the paper's format and formula sheet on the exams tab; hall-ticket notice on every end-term. 3,789 questions.
 - **[2.10.1] — 2026-11-23**: grading corrected to quizzes 40% (the better of two) and end-term 60% in every
   course (LMS announcement 20109), across course cards, briefs, notes, traps and questions. 3,769 questions.
 - **[2.10.0] — 2026-11-17**: the last lectures of the semester (pricing and marketing communications, the
