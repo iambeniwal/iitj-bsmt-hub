@@ -614,7 +614,7 @@ HUB.addCourse({
   {
    "id": "product",
    "title": "Product &amp; product strategy",
-   "tag": "Lectures 29–35",
+   "tag": "Lectures 29–35 · Module 6",
    "lede": "The first of the four Ps: what a product is, product levels, the product mix and pruning, adding products by line filling and stretching, line analysis, product strategy and co-branding.",
    "topics": [
     {
@@ -682,7 +682,7 @@ HUB.addCourse({
   {
    "id": "pricing",
    "title": "Pricing &amp; pricing strategy",
-   "tag": "Lectures 36–37",
+   "tag": "Lectures 36–37 · Module 7",
    "lede": "The price P: how a price is set from costs, competitors and customer value, the psychology that shapes how buyers judge it, and the common pricing strategies firms use.",
    "topics": [
     {
@@ -735,7 +735,7 @@ HUB.addCourse({
   {
    "id": "imc",
    "title": "Marketing communications (IMC)",
-   "tag": "Lectures 38, 40",
+   "tag": "Lectures 38, 40 · Module 8",
    "lede": "The promotion P: how a message wins scarce attention, occupies mental availability and becomes the automatic choice, through the three Cs and brain-friendly, System 1-first content.",
    "topics": [
     {

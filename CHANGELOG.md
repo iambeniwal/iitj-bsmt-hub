@@ -10,6 +10,16 @@ version needs to know what moved.
 History before 1.0.0 (the Quiz 1 sheets, versions 1.0.0–2.7.0) is in the
 [iitj-bsmtsem1-quiz1-prep changelog](https://github.com/iambeniwal/iitj-bsmtsem1-quiz1-prep/blob/main/CHANGELOG.md).
 
+## [2.10.3] — 2026-12-05
+
+### Added
+- **Module numbers on the Statistics and Marketing notes.** Every Statistics unit now names its
+  module from the official course outline (Module 1 data and descriptive statistics, 2 probability
+  and distributions, 3 sampling and estimation, 4 hypothesis testing), next to its lectures.
+  Marketing's product, pricing and communications units are labelled Modules 6, 7 and 8, as the
+  lecturer numbered them; no outline for Marketing was posted, so the earlier units keep their
+  lecture labels until the module numbers are confirmed.
+
 ## [2.10.2] — 2026-11-30
 
 ### Added

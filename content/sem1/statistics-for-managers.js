@@ -205,7 +205,7 @@ HUB.addCourse({
   {
    "id": "basics",
    "title": "Statistics &amp; the vocabulary of data",
-   "tag": "Topic 1 · Lectures 1, 3",
+   "tag": "Lectures 1, 3 · Module 1",
    "lede": "Four words he defines precisely and then uses constantly — element, variable, observation, dataset. Easy marks if you have them exactly right.",
    "topics": [
     {
@@ -228,7 +228,7 @@ HUB.addCourse({
   {
    "id": "scales",
    "title": "The four scales of measurement",
-   "tag": "Topic 1 · Lectures 1, 3",
+   "tag": "Lectures 1, 3 · Module 1",
    "lede": "Nominal, ordinal, interval, ratio — each one inherits everything below it. The hierarchy is the whole question.",
    "topics": [
     {
@@ -251,7 +251,7 @@ HUB.addCourse({
   {
    "id": "sources",
    "title": "Sources, samples &amp; analytics",
-   "tag": "Topic 2 · Lecture 2",
+   "tag": "Lecture 2 · Module 1",
    "lede": "Where data comes from, the population/sample distinction, and the three kinds of analytics.",
    "topics": [
     {
@@ -279,7 +279,7 @@ HUB.addCourse({
   {
    "id": "summarise",
    "title": "Summarising data",
-   "tag": "Topics 3–4 · Lectures 4, 5, 8",
+   "tag": "Lectures 4, 5, 8 · Module 1",
    "lede": "Which table and which chart for which data type. Plus Simpson's paradox, which is the memorable one.",
    "topics": [
     {
@@ -312,7 +312,7 @@ HUB.addCourse({
   {
    "id": "location",
    "title": "Measures of location",
-   "tag": "Topic 4 · Lecture 5",
+   "tag": "Lecture 5 · Module 1",
    "lede": "Five averages and two position measures. Knowing <em>when</em> to use each is what gets tested.",
    "topics": [
     {
@@ -340,7 +340,7 @@ HUB.addCourse({
   {
    "id": "spread",
    "title": "Measures of spread &amp; distribution shape",
-   "tag": "Topic 5 · Lecture 6 · heaviest topic",
+   "tag": "Lecture 6 · Module 1 · heaviest topic",
    "lede": "Formula-dense and therefore very examinable: variance, CV, z-scores, Chebyshev, the empirical rule, outliers and box plots.",
    "topics": [
     {
@@ -378,7 +378,7 @@ HUB.addCourse({
   {
    "id": "assoc",
    "title": "Covariance &amp; correlation",
-   "tag": "Topic 6 · Lecture 7",
+   "tag": "Lecture 7 · Module 1",
    "lede": "Two measures of linear association, and the one warning he repeated — correlation is not causation.",
    "topics": [
     {
@@ -401,7 +401,7 @@ HUB.addCourse({
   {
    "id": "prob1",
    "title": "Probability foundations",
-   "tag": "Topic 6 · Lecture 7",
+   "tag": "Lecture 7 · Module 2",
    "lede": "Experiments, sample spaces, counting rules, and the three ways to assign a probability.",
    "topics": [
     {
@@ -424,7 +424,7 @@ HUB.addCourse({
   {
    "id": "prob2",
    "title": "Probability laws &amp; Bayes",
-   "tag": "Topic 7 · Lecture 9",
+   "tag": "Lecture 9 · Module 2",
    "lede": "The formulas. Addition law, conditional probability, multiplication law, independence and Bayes.",
    "topics": [
     {
@@ -457,7 +457,7 @@ HUB.addCourse({
   {
    "id": "dists",
    "title": "Probability distributions",
-   "tag": "Lectures 10–16, 18",
+   "tag": "Lectures 10–16, 18 · Module 2",
    "lede": "Random variables, the binomial and Poisson, then the normal and exponential, and how a manager uses them to set stock levels, staffing and quality-control rules. Know how to turn a word problem into the right area under the right curve.",
    "topics": [
     {
@@ -545,7 +545,7 @@ HUB.addCourse({
   {
    "id": "sampling",
    "title": "Sampling &amp; sampling distributions",
-   "tag": "Lectures 17, 19–21, 23 · + textbook",
+   "tag": "Lectures 17, 19–21, 23 · Module 3 · + textbook",
    "lede": "Why a small sample can stand in for a whole population, how far x̄ and p̂ typically wander from μ and p, which sampling method to use when a simple random sample is not possible, and how to turn a business question into a probability for x̄.",
    "topics": [
     {
@@ -633,7 +633,7 @@ HUB.addCourse({
   {
    "id": "estimation",
    "title": "Confidence intervals &amp; sample size",
-   "tag": "Lectures 22, 24–26 · + textbook",
+   "tag": "Lectures 22, 24–26 · Module 3 · + textbook",
    "lede": "From a single best guess to a range: how wide to make an interval for a mean or a proportion at a chosen confidence level, whether to use z or t, what makes it narrower, and how big a sample a target margin needs.",
    "topics": [
     {
@@ -711,7 +711,7 @@ HUB.addCourse({
   {
    "id": "testing",
    "title": "Hypothesis testing",
-   "tag": "Lectures 27, 29–33",
+   "tag": "Lectures 27, 29–33 · Module 4",
    "lede": "From estimating a parameter to judging a claim about it: writing H₀ and Hₐ, the two errors and the cost that sets α, deciding one- and two-tailed tests of a mean (z or t) and of a proportion, and using the test to run a production line through control limits.",
    "topics": [
     {
